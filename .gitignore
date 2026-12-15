@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, checkpoints, experiment logs
+data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+runs/
+wandb/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
