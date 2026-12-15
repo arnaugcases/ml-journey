@@ -1,7 +1,7 @@
 [project]
 name = "ml-journey"
 version = "0.1.0"
-description = "Add your description here"
+description = "Code for a 36-week self-study curriculum in machine learning and AI, built from first principles."
 readme = "README.md"
 authors = [
     { name = "Arnau Garcia", email = "arnaugcases@gmail.com" }
@@ -13,9 +13,6 @@ dependencies = [
     "numpy>=2.5.5",
     "torch>=2.15.0",
 ]
-
-[project.scripts]
-ml-journey = "ml_journey:main"
 
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]

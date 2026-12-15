@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from ml-journey!")
+"""Helpers shared across weeks (plotting, checks, utilities)."""
