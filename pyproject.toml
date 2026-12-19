@@ -23,3 +23,9 @@ dev = [
     "ipywidgets>=8.1.9",
     "jupyterlab>=4.7.0",
 ]
+viz = [
+    "manim>=0.22.1",
+]
+
+[tool.uv]
+default-groups = ["dev", "viz"]

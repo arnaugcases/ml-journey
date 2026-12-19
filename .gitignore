@@ -22,3 +22,7 @@ wandb/
 .vscode/
 .idea/
 .DS_Store
+
+# Private tutor context (not published)
+CLAUDE.local.md
+syllabus
